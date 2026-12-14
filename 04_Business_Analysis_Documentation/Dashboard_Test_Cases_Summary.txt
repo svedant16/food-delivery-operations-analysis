@@ -1,0 +1,16 @@
+# Dashboard Validation Summary
+
+The following ten dashboard validation checks were recorded as passed:
+
+1. Total Orders KPI = 600.
+2. Cancellation Rate KPI = 9.33%.
+3. Average Delivery Time KPI = 39.89 minutes.
+4. Late Delivery Rate KPI = 74.08%.
+5. City filter selection updates relevant visuals.
+6. Daily order trend and tooltips behave as expected.
+7. Distance category counts and late rates match the SQL results.
+8. City-wise average delivery-time chart and filter behave as expected.
+9. Cancellation reason counts and shares match the SQL results.
+10. All 12 restaurant late-delivery rates match the SQL results.
+
+Scope limitation: These checks validate displayed values and selected interactions. They do not represent performance, security, accessibility or production acceptance testing.
