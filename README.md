@@ -1,5 +1,3 @@
-# food-delivery-operations-analysis
-SQL and Power BI analysis of 600 synthetic food delivery orders: cancellations, late deliveries and restaurant performance.
 # Food Delivery Operations Analysis
 
 SQL and Power BI analysis of 600 synthetic food delivery orders across 5 Indian cities, covering cancellations, late deliveries and restaurant performance.
@@ -25,3 +23,4 @@ PostgreSQL, Microsoft Power BI
 - 03_PowerBI_Dashboard: dashboard file
 - 04_Business_Analysis_Documentation: project report and test checks
 - 05_Project_Overview: project overview
+- 
