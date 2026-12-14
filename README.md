@@ -23,4 +23,3 @@ PostgreSQL, Microsoft Power BI
 - 03_PowerBI_Dashboard: dashboard file
 - 04_Business_Analysis_Documentation: project report and test checks
 - 05_Project_Overview: project overview
-- 
